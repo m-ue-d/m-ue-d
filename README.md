@@ -23,6 +23,8 @@ I am a IT-fanatic that enjoys discovering new stuff. Working with friends is als
 (You can also find me on Soundcloud: <a href="https://soundcloud.com/m-ue-d">m-ue-d</a>)
 
 ## 🔭WHAT ARE YOU DOING?
+Mainly working on a private project. Keep your ears up, i will post it once it is ready =)
+
 I am currently continuing working on a program called Squavy, which is a free Web DAW. \
 You can check it out at <a href="https://github.com/Squavy-DAW">Squavy-DAW</a> 🦑 once it goes public.
 
